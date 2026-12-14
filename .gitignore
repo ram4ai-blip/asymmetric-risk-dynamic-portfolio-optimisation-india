@@ -1,0 +1,7 @@
+# raw vendor data (check the data provider's terms before publishing it)
+data/
+# generated results
+output*/
+__pycache__/
+*.pyc
+.venv/

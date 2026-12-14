@@ -60,7 +60,7 @@ ALPHA = 0.95                     # CVaR confidence level
 COSTS_BPS = [5, 10, 20]
 MAIN_COST_BPS = 10
 # PLACEHOLDER risk-free rate (annual). Replace with a cited proxy.
-RF_ANNUAL = 0.0
+RF_ANNUAL = 0.0734
 # first rebalance date (information up to this date)
 OOS_START = "2020-12-31"
 BOOT_REPS = 5000
@@ -761,7 +761,7 @@ def stage_robust(out, window, oos_start, force):
     summary = pd.concat({k: v[cols] for k, v in frames.items()}).round(3)
     summary.to_csv(out / "table6_robustness.csv")
     print("\nTABLE 6: robustness (net of", MAIN_COST_BPS, "bp, rf =",
-          f"{RF_ANNUAL:.1%} placeholder)\n", summary.to_string())
+          f"{RF_ANNUAL:.1%})\n", summary.to_string())
     print("robust done.")
 
 
